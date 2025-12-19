@@ -1,0 +1,253 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff; /* Alice blue */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #2e8b57; /* Sea green */
+}
+
+.search {
+  margin-bottom: 20px;
+  text-align: center;
+  background-color: #e6f7ff; /* Light cyan */
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.search input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.projects-section {
+  margin-bottom: 30px;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: #f5fffa; /* Mint cream */
+}
+
+.add-project {
+  display: flex;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.project-list {
+  list-style: none;
+  padding: 0;
+}
+
+.project-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  background-color: #fffacd; /* Lemon chiffon */
+  margin-bottom: 5px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.add-task {
+  display: flex;
+  margin-bottom: 20px;
+  gap: 10px;
+  flex-wrap: wrap;
+  background-color: #ffe4e1; /* Misty rose */
+  padding: 15px;
+  border-radius: 5px;
+}
+
+input, select {
+  padding: 10px;
+  font-size: 16px;
+  flex: 1;
+  min-width: 120px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #4682b4; /* Steel blue */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #5a9bd4; /* Lighter blue */
+}
+
+.filters {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: #e0ffff; /* Light cyan */
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: white;
+  transition: box-shadow 0.3s;
+}
+
+.task-item:hover {
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.task-item.low {
+  border-left: 5px solid green;
+}
+
+.task-item.medium {
+  border-left: 5px solid #ffa500; /* Orange */
+}
+
+.task-item.high {
+  border-left: 5px solid red;
+}
+
+.task-item.overdue {
+  background-color: #ffe6e6;
+}
+
+.task-item.status-todo {
+  background-color: #f0f0f0;
+}
+
+.task-item.status-in-progress {
+  background-color: #fffacd;
+}
+
+.task-item.status-done {
+  background-color: #e6ffe6;
+}
+
+.task-content {
+  flex: 1;
+}
+
+.status {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  text-transform: capitalize;
+}
+
+.due-date {
+  display: block;
+  font-size: 12px;
+  color: #666;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.edit-mode {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+.edit-mode input {
+  flex: 1;
+}
+
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #2e8b57;
+}
+
+.login-container form div {
+  margin-bottom: 15px;
+}
+
+.login-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2e8b57;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #228b22;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #c82333;
+}
